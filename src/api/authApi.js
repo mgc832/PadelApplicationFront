@@ -1,7 +1,7 @@
 import { apiFetch } from "./client.js";
 
 export async function registerUsuario(data) {
-  return apiFetch("/auth/register", {
+  return apiFetch("/auth/usuario", {
     method: "POST",
     body: JSON.stringify(data)
   });
@@ -10,7 +10,7 @@ export async function registerUsuario(data) {
 export async function login(data) {
   // Respuesta esperada del back:
   // { id, nombre, apellidos, email, tipoUsuario, token }
-  const res = await apiFetch("/auth/login", {
+  const res = await apiFetch("/auth/token", {
     method: "POST",
     body: JSON.stringify(data)
   });

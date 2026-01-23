@@ -22,10 +22,10 @@ function Navbar() {
         <nav className="nav">
           {!usuario && (
             <>
-              <Link to="/register" className="nav-link">
+              <Link to="/usuario" className="nav-link">
                 Registro
               </Link>
-              <Link to="/login" className="btn btn-primary">
+              <Link to="/token" className="btn btn-primary">
                 Login
               </Link>
             </>

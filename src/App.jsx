@@ -14,8 +14,8 @@ function App() {
       <main className="main">
         <Routes>
           <Route path="/" element={<HomePage />} />
-          <Route path="/register" element={<RegisterPage />} />
-          <Route path="/login" element={<LoginPage />} />
+          <Route path="/usuario" element={<RegisterPage />} />
+          <Route path="/token" element={<LoginPage />} />
           <Route
             path="/zona-privada"
             element={

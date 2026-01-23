@@ -6,8 +6,8 @@ function HomePage() {
   const { usuario } = useAuth();
   const navigate = useNavigate();
 
-  const goRegister = () => navigate("/register");
-  const goLogin = () => navigate("/login");
+  const goRegister = () => navigate("/usuario");
+  const goLogin = () => navigate("/token");
   const goPrivate = () => navigate("/zona-privada");
 
   return (

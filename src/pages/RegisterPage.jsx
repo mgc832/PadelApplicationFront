@@ -27,7 +27,6 @@ function RegisterPage() {
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
 
-  // refs para hacer focus en el primer error
   const refs = useRef({
     nombre: null,
     apellidos: null,
@@ -67,7 +66,6 @@ function RegisterPage() {
 
     setFieldErrors(errors);
 
-    // focus al primer campo con error
     const firstKey = Object.keys(errors)[0];
     if (firstKey && refs.current[firstKey]) {
       refs.current[firstKey].focus();
@@ -115,7 +113,7 @@ function RegisterPage() {
       };
 
       await registerUsuario(payload);
-      navigate("/login");
+      navigate("/token");
     } catch (err) {
       setError(err.message || "Error al registrar el usuario");
     } finally {
